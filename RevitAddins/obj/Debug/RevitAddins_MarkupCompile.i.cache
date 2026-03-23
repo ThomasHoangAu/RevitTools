@@ -1,0 +1,20 @@
+﻿RevitAddins
+
+
+library
+C#
+.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\
+RevitAddins
+none
+false
+DEBUG;TRACE
+
+102122008294
+21371895140
+471822186829
+119259364194
+Controls\ToggleableTextBox.xaml;UICommands\DimensionTextWindow.xaml;MyApplicationSettingsWindow.xaml;UICommands\PipeEndPrepBCWindow.xaml;UICommands\PipeEndPrepWindow.xaml;Controls\PipingSystemSelectorControl.xaml;UICommands\PipingLCDockablePane.xaml;UICommands\ParameterManagerDockablePane.xaml;UICommands\SimpleFilterDockablePane.xaml;Controls\TextBoxWithLabel.xaml;
+
+False
+

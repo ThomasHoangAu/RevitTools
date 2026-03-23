@@ -1,0 +1,15 @@
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\RevitAddins.csproj.AssemblyReference.cache
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\Controls\TextBoxWithLabel.baml
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\Controls\ToggleableTextBox.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\UICommands\DimensionTextWindow.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\MyApplicationSettingsWindow.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\UICommands\PipeEndPrepBCWindow.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\UICommands\PipeEndPrepWindow.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\Controls\PipingSystemSelectorControl.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\UICommands\PipingLCDockablePane.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\UICommands\ParameterManagerDockablePane.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\UICommands\SimpleFilterDockablePane.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\Controls\TextBoxWithLabel.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\RevitAddins_MarkupCompile.cache
+C:\Users\hoang\Downloads\RevitTools-2.1_beta (1)\RevitTools-2.1_beta\RevitAddins\obj\Debug\RevitAddins_MarkupCompile.lref
